@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "VisualFingerprint",
+  "version": "1.0.0",
+  "description": "Copies a text-only fingerprint of a page's visual feel (tokens + component tree).",
+  "permissions": ["activeTab", "scripting", "clipboardWrite"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "VisualFingerprint"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
